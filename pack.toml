@@ -1,0 +1,13 @@
+name = "CozyCraft"
+author = "cirrahn"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6d49173ff9cafa73da15339b265a1a7b979a1a2709267497958ff24275e0b761"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

@@ -1,0 +1,2 @@
+VANILLA_SUN=true
+VANILLA_MOON=true

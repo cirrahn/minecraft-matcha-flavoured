@@ -2,4 +2,21 @@
 
 scratch/
 
+/deploy/
+/tools/
+/tests/
+/bootstrap/
+/dist/
+/server/
+/test-runtime/
+/world*/
+/logs/
+/.minecraft/
+/.packwiz/
+/.env
+*.jar
+*.zip
+*.mrpack
+__pycache__/
+
 

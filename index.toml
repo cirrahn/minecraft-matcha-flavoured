@@ -1,0 +1,215 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/iris.properties"
+hash = "7966686d72372b327f9d0a3b217d293f0c414200112889a5259402cec3a62478"
+preserve = true
+
+[[files]]
+file = "config/resourcepackoverrides.json"
+hash = "c76954f8a5fc8239303c4a6570fcd91cba95731c749249cbd9afec11ab2e504b"
+
+[[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "220a55f27ae0b5dbcf111bc720ff9b0e3c1255b095dcc80ec77f25bc7bc0d07d"
+metafile = true
+
+[[files]]
+file = "mods/better-advancements.pw.toml"
+hash = "1902870887f8aa75b3b1880bc7295d10312265dac408d361aad6019f2cb56872"
+metafile = true
+
+[[files]]
+file = "mods/better-clouds.pw.toml"
+hash = "79062465855a530346316a715273db36ed676b6e281d963c816e1cd9066833bb"
+metafile = true
+
+[[files]]
+file = "mods/bundle-upgrade.pw.toml"
+hash = "71c6fc2d0073a1763156a8e7fe198f9369214f3df14c9f5ff7c337c3bf5316ec"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "edacd02397d1f2d1ab9a69e7acd366df5a74b15d8166373d7ad9a2437cdd18be"
+metafile = true
+
+[[files]]
+file = "mods/continents.pw.toml"
+hash = "cb726a0bccea4fca5dbb3516b417a64bb6a0bfdb44ba8c90f8040e1e746703a2"
+metafile = true
+
+[[files]]
+file = "mods/cosy-critters.pw.toml"
+hash = "6022022510f058ea6ceeac84455b13f79b4a7f8625ec588543d2485d7c3f3571"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "b093a2021efb2cc8079fccadde846e4ccf2f2a79df4e07df77034b52b8e138b4"
+metafile = true
+
+[[files]]
+file = "mods/cull-leaves.pw.toml"
+hash = "4c7bac891d08b58d7be2aabf08ecf2d00507a04fef16e8c23bfbbe363a71bcf1"
+metafile = true
+
+[[files]]
+file = "mods/easy-shulker-boxes.pw.toml"
+hash = "d7430347e7f07205e58f22a5689aba739088bb69647cf2c070f40ea320eac205"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "496a3957e7b14c2feb8baf83af640836874305312bfdb3baaa12f656065b7532"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "7cc96803724c8b34bf026d768a6dde18d5bd2eeaf23d261a2c4a535544263b31"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "6577d3d37ef8fe58587cb9e79216e2c2b6ffb0b8d78e09ee36d1271e7c97984c"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
+metafile = true
+
+[[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "430704e2f5fff3fce0d1c635090cd56542baeecb16b9768e412f041ff6908cf4"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "aa73c5c61a2e26d7c8aeafca23504f4e34e9d34238fffe4613b6f314dfd35776"
+metafile = true
+
+[[files]]
+file = "mods/punchy-fpa.pw.toml"
+hash = "7eebd0c934822a6261197528ca9ca31e7c1b126e67a43f41cf7a3d5e0e9e984b"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "61feaeb337fd86220304e66f63d1346339e6330c18a1a3f733a4ac12ddd840db"
+metafile = true
+
+[[files]]
+file = "mods/resource-pack-overrides.pw.toml"
+hash = "27ef8e986efd4f8b6e20f9c104d19673b499b45578161883bd1ffc2926f4def0"
+metafile = true
+
+[[files]]
+file = "mods/skyboxify.pw.toml"
+hash = "04aec5e7b30ada3267c9e928ed93502052e7d63123045ecd5517d8f066b5cf02"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "4efa5c428c12487bd6da07d525fb19af4f33ea3adf9bec94a0dedc8f77a08550"
+metafile = true
+
+[[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "e1b2e809498088f7921d7d92a730ece3c10073fbd0d439d1818d4d9aec4c864a"
+metafile = true
+
+[[files]]
+file = "mods/visuality.pw.toml"
+hash = "654073f6a13203019cd895e3a4d2d531efc1c40f1f1c385b082473584ff0af48"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "6b04a1894eb2c5d70f5c1541a74e04ea3016a2cf9038a2ef3b78b6891f2c73ea"
+metafile = true
+
+[[files]]
+file = "resourcepacks/better-leaves.pw.toml"
+hash = "eb0b5f269171cd5b891d9bdf2c5da89698e21a71ffec1172ead75bc19411cbdc"
+metafile = true
+
+[[files]]
+file = "resourcepacks/cubic-sun-moon.pw.toml"
+hash = "6d198fcead3ae516d33d9011f3ecf9717a72b963aadea7a6b3ad7f0c7cada070"
+metafile = true
+
+[[files]]
+file = "resourcepacks/dramatic-skys.pw.toml"
+hash = "8f967b7e600898db0ee79dedf76eb5969df6c7ccec87f0b708445eed99ea8268"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fancy-crops.pw.toml"
+hash = "43bf7103961332b7032ccb9193aca3874266a0a528830113037a29bcbc697eb9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations-extensions.pw.toml"
+hash = "2b8b43669c6d339c8835f6e4e790eaa5342c35f765399f3bcca5ffbaa9b14cdc"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "817c682d213e4d8ef43a4b1c674c17970b2368dee45b793f53e009f4f4a95384"
+metafile = true
+
+[[files]]
+file = "resourcepacks/hyper-punchy.pw.toml"
+hash = "6154dd5a5c1deabd6dee5097240c58412d1492191b492590c1094617e8947c73"
+metafile = true
+
+[[files]]
+file = "resourcepacks/refined-buckets.pw.toml"
+hash = "09afc35d44cc6fd1f57c7cb5fc65fdc13f82c3013bc1871571d45293577cfdab"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
+hash = "1b06db8bca1dc7e75bc9ab2cf35750b4fecf4c40e9b38ebc9e9a43cbcacdf5d9"
+preserve = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "1e4109987a9d4b0bab4302601e08b365b0e3d5b3a39b14b7134f8655c29a6bcc"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon_v1.4.zip.txt"
+hash = "51e44b2f3cf8eadc090c93ddf1ed0704393a1d4d9b39c2657ed5b3828a4bf7b3"
+preserve = true
