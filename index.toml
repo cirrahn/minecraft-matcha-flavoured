@@ -6,6 +6,11 @@ hash = "7966686d72372b327f9d0a3b217d293f0c414200112889a5259402cec3a62478"
 preserve = true
 
 [[files]]
+file = "config/punchy/punchy_config.json"
+hash = "07b0d93d3934c773472392ab8d5fe6d2462b953f4a38b6191922371f852694b2"
+preserve = true
+
+[[files]]
 file = "config/resourcepackoverrides.json"
 hash = "042a5ed432498dbb58420168cbc61232dd807ac35467234f22dd4f472c7487ef"
 
@@ -30,13 +35,18 @@ hash = "79062465855a530346316a715273db36ed676b6e281d963c816e1cd9066833bb"
 metafile = true
 
 [[files]]
+file = "mods/better-combat.pw.toml"
+hash = "966452daf5072e4cb6e8a855ab74bb0eb4d8635701bf2bc1bade5bd5418bf725"
+metafile = true
+
+[[files]]
 file = "mods/bundle-upgrade.pw.toml"
 hash = "71c6fc2d0073a1763156a8e7fe198f9369214f3df14c9f5ff7c337c3bf5316ec"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "edacd02397d1f2d1ab9a69e7acd366df5a74b15d8166373d7ad9a2437cdd18be"
+hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
 metafile = true
 
 [[files]]
@@ -85,6 +95,11 @@ hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
 metafile = true
 
 [[files]]
+file = "mods/first-person-model.pw.toml"
+hash = "0d72c37187deda978a4dccb8ded0f02f92906c7c5958f3a95e23716f7ef81675"
+metafile = true
+
+[[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
 metafile = true
@@ -110,6 +125,11 @@ hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
 metafile = true
 
 [[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "7172be35fa0b668edcb0599e6f507e92b14f13f3d90d2c99028e456fb2994a07"
+metafile = true
+
+[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "430704e2f5fff3fce0d1c635090cd56542baeecb16b9768e412f041ff6908cf4"
 metafile = true
@@ -117,6 +137,11 @@ metafile = true
 [[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "aa73c5c61a2e26d7c8aeafca23504f4e34e9d34238fffe4613b6f314dfd35776"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "e1d10aeadc208dbfa1522e6b1de7e9cbfac45091acad2522b712c4ab5952bd25"
 metafile = true
 
 [[files]]
@@ -147,6 +172,11 @@ metafile = true
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
 hash = "e1b2e809498088f7921d7d92a730ece3c10073fbd0d439d1818d4d9aec4c864a"
+metafile = true
+
+[[files]]
+file = "mods/tools-on-my-back.pw.toml"
+hash = "85a411eba28ae3c9b05f59a161687280c7870078b9fc5c8e66021f1f32f31465"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Tools On My Back (TOMB)"
+filename = "tools-on-my-back-1.1.5+26.3+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/rQou28Z1/versions/Iv041ndY/tools-on-my-back-1.1.5%2B26.3%2Bfabric.jar"
+hash-format = "sha512"
+hash = "0c9a006df7ec5583ac6eb99c88973ac03f2fdbab03bccb836f3e31b55ca7a583a5a84f23a1a2250579d56dcd4bb5b6ffc1ce8f2e79e92b9ecb73d80af186a68d"
+
+[update]
+[update.modrinth]
+mod-id = "rQou28Z1"
+version = "Iv041ndY"

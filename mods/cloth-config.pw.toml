@@ -1,6 +1,6 @@
 name = "Cloth Config API"
 filename = "cloth-config-fabric-26.3.161.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar"
