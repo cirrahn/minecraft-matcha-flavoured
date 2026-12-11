@@ -7,7 +7,12 @@ preserve = true
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "c76954f8a5fc8239303c4a6570fcd91cba95731c749249cbd9afec11ab2e504b"
+hash = "042a5ed432498dbb58420168cbc61232dd807ac35467234f22dd4f472c7487ef"
+
+[[files]]
+file = "config/streamsreflowing.properties"
+hash = "b9097915efd78d7bf9d12e9f43e23102c9facb08455fdd9b9eac84f646eedf78"
+preserve = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
@@ -196,20 +201,10 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
-hash = "1b06db8bca1dc7e75bc9ab2cf35750b4fecf4c40e9b38ebc9e9a43cbcacdf5d9"
+hash = "ac3dc53e45c0308726d1e771726a546ea46e9d4f5c3ca33f10daaef42ce6368e"
 preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
 metafile = true
-
-[[files]]
-file = "shaderpacks/photon-shader.pw.toml"
-hash = "1e4109987a9d4b0bab4302601e08b365b0e3d5b3a39b14b7134f8655c29a6bcc"
-metafile = true
-
-[[files]]
-file = "shaderpacks/photon_v1.4.zip.txt"
-hash = "51e44b2f3cf8eadc090c93ddf1ed0704393a1d4d9b39c2657ed5b3828a4bf7b3"
-preserve = true
