@@ -18,5 +18,6 @@ scratch/
 *.zip
 *.mrpack
 __pycache__/
+*.stackdump
 
 

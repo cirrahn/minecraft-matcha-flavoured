@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "9ccb534eea776ea8d3b687445bdd6a2c77499c6fad3bfbf3277c4cc0520f1e5a"
+preserve = true
+
+[[files]]
 file = "config/iris.properties"
 hash = "7966686d72372b327f9d0a3b217d293f0c414200112889a5259402cec3a62478"
 preserve = true
@@ -67,6 +72,11 @@ metafile = true
 [[files]]
 file = "mods/cull-leaves.pw.toml"
 hash = "4c7bac891d08b58d7be2aabf08ecf2d00507a04fef16e8c23bfbbe363a71bcf1"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "0f63e5c07ab02b5064410a2b1791a10fc749ade5ae82fafc4cf9ad1d39f609c1"
 metafile = true
 
 [[files]]

@@ -25,3 +25,4 @@ logs/
 *.zip
 *.mrpack
 __pycache__/
+*.stackdump

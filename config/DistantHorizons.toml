@@ -1,0 +1,9 @@
+_version = 6
+
+[server]
+maxGenerationRequestDistance = 256
+maxSyncOnLoadRequestDistance = 256
+realTimeUpdateDistanceRadiusInChunks = 128
+
+[client.advanced.graphics.quality]
+lodChunkRenderDistanceRadius = 256
