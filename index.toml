@@ -6,6 +6,10 @@ hash = "9ccb534eea776ea8d3b687445bdd6a2c77499c6fad3bfbf3277c4cc0520f1e5a"
 preserve = true
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "19c3b14600683cabe9faa8b91b7b5cf948d6861f5d89d09101c09a87ecab8d70"
+
+[[files]]
 file = "config/iris.properties"
 hash = "7966686d72372b327f9d0a3b217d293f0c414200112889a5259402cec3a62478"
 preserve = true
@@ -27,6 +31,11 @@ preserve = true
 [[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "220a55f27ae0b5dbcf111bc720ff9b0e3c1255b095dcc80ec77f25bc7bc0d07d"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "9071d6442925e0fe82c2d4887e67d0e711ea384c090a1949288c92167bb48e46"
 metafile = true
 
 [[files]]
@@ -75,6 +84,11 @@ hash = "4c7bac891d08b58d7be2aabf08ecf2d00507a04fef16e8c23bfbbe363a71bcf1"
 metafile = true
 
 [[files]]
+file = "mods/default-options.pw.toml"
+hash = "37b073599d01c9e6dd418a83eddbd4e109eae16dffc603a1123a1eb9c66ed135"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "0f63e5c07ab02b5064410a2b1791a10fc749ade5ae82fafc4cf9ad1d39f609c1"
 metafile = true
@@ -115,6 +129,11 @@ hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
 metafile = true
 
 [[files]]
+file = "mods/freecam.pw.toml"
+hash = "12f06ccad4f7f13594c4ad0616c19cab1175673b1286b14759f726fb956fca53"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
 metafile = true
@@ -147,6 +166,11 @@ metafile = true
 [[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "aa73c5c61a2e26d7c8aeafca23504f4e34e9d34238fffe4613b6f314dfd35776"
+metafile = true
+
+[[files]]
+file = "mods/plasmo-voice.pw.toml"
+hash = "da9e6444fe56a7e9ab0d9fb2d031ae8f85b8b96ffee19e9df7fdeb6d93e54246"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Plasmo Voice"
+filename = "plasmovoice-fabric-26.3-2.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1bZhdhsH/versions/NOltUk6J/plasmovoice-fabric-26.3-2.2.1.jar"
+hash-format = "sha512"
+hash = "e80a15b41e5620d9f860251b415c7c33214bdf4a5cb8e0fdfbb8ec578975715a3dee8e4abd4ce4732f473f78d5433e17fb293b06134caa20f5ff4b26471759b5"
+
+[update]
+[update.modrinth]
+mod-id = "1bZhdhsH"
+version = "NOltUk6J"

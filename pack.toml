@@ -1,12 +1,12 @@
 name = "CozyCraft"
 author = "cirrahn"
-version = "1.0.3"
+version = "1.0.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8f79dad8bcdcb1e3b74db7e5a86dad2f47d15de05800a098ab1a0db9af2f39c7"
+hash = "0d6c5caefcc4bbb667ca204bbb1ac72b85b1b909e43aff67a7953340cfeb6616"
 
 [versions]
 fabric = "0.20.1"
