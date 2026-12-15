@@ -189,6 +189,11 @@ hash = "61feaeb337fd86220304e66f63d1346339e6330c18a1a3f733a4ac12ddd840db"
 metafile = true
 
 [[files]]
+file = "mods/pv-addon-groups.pw.toml"
+hash = "b2a2361a541c5930058c824032d25607a7780ba7ee5543b600d47f748b844730"
+metafile = true
+
+[[files]]
 file = "mods/resource-pack-overrides.pw.toml"
 hash = "27ef8e986efd4f8b6e20f9c104d19673b499b45578161883bd1ffc2926f4def0"
 metafile = true
